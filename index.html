@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Elles du Sud</title>
+<meta name="claude:search" content="Site d'un run club féminin des Pyrénées-Orientales : présentation du club et de sa communauté, illustrations, sorties le dimanche et le mercredi, déroulé, questions fréquentes et message à copier pour rejoindre le groupe. Logo géant rose et grenat dont les deux L sont des jambes qui courent, grosse typographie. Landing page, site de club de course à pied.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..900&display=swap">
+<style>
+:root{color-scheme:light;--rose:#FFD9DC;--grenat:#8E1230;--corail:#E23F2B;--nuit:#2A0510;--g:max(16px,3.2vw)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--rose);color:var(--nuit);font:500 18px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ol,dl,dd{margin:0}a{color:inherit}
+.xl{font-weight:900;font-stretch:125%;line-height:.92;letter-spacing:-.045em;text-wrap:balance}
+h2.xl{font-size:clamp(38px,7.4vw,104px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:58px;padding:0 30px;border:0;border-radius:99px;background:var(--nuit);color:#fff;font:800 18px Archivo,Arial,sans-serif;text-decoration:none;cursor:pointer;transition:background .2s,transform .2s}
+.btn:hover{background:var(--grenat);transform:translateY(-3px)}:focus-visible{outline:3px solid var(--nuit);outline-offset:4px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{min-height:min(100svh,980px);display:flex;flex-direction:column;justify-content:space-between;gap:24px;padding:18px var(--g) 26px;color:var(--grenat)}
+.top,.bas{display:flex;justify-content:space-between;gap:16px 32px;font-weight:800}.top{align-items:center}.top a{display:inline-flex;align-items:center;min-height:44px}nav{display:flex;gap:0 24px}.top>span,nav a{white-space:nowrap}@media(max-width:560px){.opt{display:none!important}}
+.geant{position:relative}.geant svg{display:block;width:100%;overflow:visible}
+h1{font-size:clamp(22px,3.5vw,52px);line-height:1;font-weight:900;font-stretch:125%;letter-spacing:-.03em;margin-top:clamp(18px,2.5vw,36px)}
+.bas{align-items:flex-end;flex-wrap:wrap}.bas p{max-width:26em;font-weight:500;color:var(--nuit);font-size:20px;line-height:1.4}
+.rond{position:absolute;right:0;bottom:-7%;width:clamp(96px,14vw,210px);aspect-ratio:1;border-radius:50%;background:#FFB547;color:var(--nuit);display:grid;place-content:center;text-align:center;font-weight:900;font-stretch:125%;line-height:1;font-size:clamp(13px,1.75vw,26px);letter-spacing:-.03em;transform:rotate(-10deg);text-decoration:none;transition:transform .3s}.rond:hover{transform:rotate(6deg) scale(1.06)}
+.j.a{transform:rotate(18deg);animation:run .42s ease-in-out 16 alternate}.j.b{transform:rotate(-12deg);animation:run .42s ease-in-out 16 alternate-reverse}
+.geant:hover .a{animation:run .34s ease-in-out infinite alternate}.geant:hover .b{animation:run .34s ease-in-out infinite alternate-reverse}
+@keyframes run{from{transform:rotate(18deg)}to{transform:rotate(-12deg)}}
+@media(max-width:700px){.geant{margin-block:auto}.rond{bottom:auto;top:calc(100% - 10px)}h1{max-width:60%}.bas .btn{width:100%}}
+</style>
+<main>
+<section class="hero" id="haut"><div class="top"><span>Run club entre filles</span><nav aria-label="Menu"><a href="#club" class="opt">Le club</a><a href="#sortie" class="opt">Les sorties</a><a href="#rejoindre">Rejoindre</a></nav></div>
+<div class="geant"><svg viewBox="-24 -24 790 270" aria-hidden="true"><g fill="none" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"><g stroke="#8E1230"><path d="M100 0H0V200H100M0 100H82"></path><path d="M580 0H480V200H580M480 100H562"></path><path d="M738 28C718 -10 642 -12 642 50C642 112 742 88 742 150C742 212 662 212 640 172"></path></g><g stroke="#E23F2B"><g transform="translate(224 0)"><path class="j a" d="M0 0V200H90"></path></g><g transform="translate(288 0)"><path class="j b" d="M0 0V200H90"></path></g></g></g></svg><h1 aria-label="Elles du Sud, Pyrénées-Orientales">du Sud, Pyrénées-Orientales</h1><a class="rond" href="#sortie"><span>Dim. 10 h</span><span>Mer. 19 h</span></a></div>
+<div class="bas"><p>Le run club entre filles des Pyrénées-Orientales. Le dimanche matin et le mercredi soir, on court à allure papote. Tous niveaux, gratuit.</p><a class="btn" href="#rejoindre">Je viens courir</a></div></section>
+<style>
+.ban{background:var(--corail);color:#fff;overflow:hidden;padding:20px 0}.ban div{white-space:nowrap;font-size:clamp(30px,5vw,68px);width:max-content}
+@supports(animation-timeline:scroll()){.ban div{animation:gl linear both;animation-timeline:view()}@keyframes gl{from{transform:translateX(0)}to{transform:translateX(-35%)}}}
+</style>
+<div class="ban" aria-hidden="true"><div class="xl">On part ensemble / On rentre ensemble / On part ensemble / On rentre ensemble / On part ensemble</div></div>
+<style>
+#club{padding:clamp(56px,8vw,120px) var(--g);color:var(--grenat)}#club .tx{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px 56px;align-items:end}
+#club .tx>p{color:var(--nuit);font-size:20px}#club ul{list-style:none;margin:clamp(32px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+#club li{background:#fff;border-radius:32px;padding:clamp(22px,2.6vw,34px);color:var(--nuit)}#club li b{display:block;font-size:clamp(28px,3.4vw,48px);color:var(--grenat);margin-bottom:10px}#club li:nth-child(2){background:var(--grenat);color:var(--rose)}#club li:nth-child(2) b{color:#fff}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}.gal figure{margin:0;border-radius:32px;overflow:hidden;background:#fff}.gal svg{display:block;width:100%;height:auto}
+.gal figcaption{padding:16px 22px 20px;font-size:clamp(20px,1.9vw,28px);color:var(--grenat)}
+@media(max-width:900px){.gal{grid-template-columns:repeat(2,minmax(0,1fr))}#club ul{grid-template-columns:minmax(0,1fr)}#club .tx{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="club"><div class="tx"><h2 class="xl">Courir entre filles, à son rythme</h2><p>Elles du Sud, ce sont deux rendez-vous par semaine pour courir ensemble dans les Pyrénées-Orientales. Débutante ou habituée, tu as ta place.</p></div>
+<ul><li><b class="xl">Toutes les allures</b>On suit le rythme de la dernière, et marcher un peu, ça compte aussi.</li><li><b class="xl">Jamais seule</b>Une fille ouvre, une autre ferme la marche, on part et on rentre ensemble.</li><li><b class="xl">Gratuit</b>Pas d’adhésion, pas d’engagement. Tu paies juste ton café.</li></ul>
+<div class="gal"><figure><svg viewBox="0 0 400 300" role="img" aria-label="Lever de soleil"><defs><linearGradient id="a" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9DC"/><stop offset="1" stop-color="#FFB9A6"/></linearGradient></defs><rect width="400" height="300" fill="url(#a)"/><circle cx="270" cy="120" r="62" fill="#FFB547"/><path fill="#F0A0A6" d="M0 190C80 150 140 170 200 140C260 112 320 150 400 135V300H0z"/><path fill="#D0677A" d="M0 230C110 200 220 225 400 200V300H0z"/><path fill="#8E1230" d="M150 300C185 260 220 240 400 232V300z"/><path stroke="#FFD9DC" stroke-width="4" stroke-dasharray="18 14" fill="none" d="M196 300C226 268 280 250 400 244"/><g fill="none" stroke="#E23F2B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" transform="translate(112 128) scale(0.9)"><path transform="rotate(18)" d="M0 0V100H45"/><path transform="translate(32 0) rotate(-12)" d="M0 0V100H45"/></g></svg><figcaption class="xl">Lever de soleil</figcaption></figure><figure><svg viewBox="0 0 400 300" role="img" aria-label="La mer pas loin"><defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFF3F2"/><stop offset="1" stop-color="#FFD9DC"/></linearGradient></defs><rect width="400" height="300" fill="url(#b)"/><circle cx="110" cy="150" r="56" fill="#FFB547"/><rect y="150" width="400" height="80" fill="#8E1230"/><path stroke="#FFD9DC" stroke-width="5" stroke-linecap="round" d="M40 175H120M220 172H330M90 200H200M270 210H370"/><path fill="#FFB547" d="M0 230C120 214 260 236 400 222V300H0z"/><g fill="none" stroke="#E23F2B" stroke-width="22" stroke-linecap="round" stroke-linejoin="round" transform="translate(262 176) scale(0.62)"><path transform="rotate(18)" d="M0 0V100H45"/><path transform="translate(32 0) rotate(-12)" d="M0 0V100H45"/></g></svg><figcaption class="xl">La mer pas loin</figcaption></figure><figure><svg viewBox="0 0 400 300" role="img" aria-label="Le Canigou au fond"><defs><linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD9DC"/><stop offset="1" stop-color="#FFF3F2"/></linearGradient></defs><rect width="400" height="300" fill="url(#c)"/><path fill="#B23A55" d="M0 260L120 150L180 182L250 62L400 250V300H0z"/><path fill="#FFF3F2" d="M250 62L294 118L274 112L258 128L242 112L222 118z"/><path fill="#8E1230" d="M0 268C140 246 260 262 400 246V300H0z"/><circle cx="90" cy="80" r="30" fill="#FFB547"/></svg><figcaption class="xl">Le Canigou au fond</figcaption></figure><figure><svg viewBox="0 0 400 300" role="img" aria-label="Le café d’après"><rect width="400" height="300" fill="#FFB547"/><ellipse cx="200" cy="248" rx="120" ry="20" fill="#E23F2B"/><path fill="#8E1230" d="M120 130H280V190C280 232 252 252 200 252C148 252 120 232 120 190z"/><path fill="none" stroke="#8E1230" stroke-width="18" d="M278 152C326 150 326 214 274 208"/><path fill="none" stroke="#FFF3F2" stroke-width="12" stroke-linecap="round" d="M170 104C154 82 186 70 170 46M214 104C198 82 230 70 214 46"/></svg><figcaption class="xl">Le café d’après</figcaption></figure></div></section>
+<style>
+#sortie{background:var(--grenat);color:var(--rose);padding:clamp(56px,8vw,120px) var(--g)}
+#sortie .date{white-space:normal;margin-bottom:.1em!important}#heure{margin-bottom:max(.8em,32px);color:#fff}#sortie p{font-size:clamp(20px,2.2vw,30px);font-weight:800}.date{display:block;font-size:clamp(44px,10vw,170px)!important;color:#fff;margin:.12em 0 max(.3em,32px) -.04em}
+#sortie ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}#sortie li{font-size:17px}
+#sortie b{display:block;font-size:clamp(34px,4.6vw,68px);color:#fff;margin-bottom:8px}
+@media(max-width:700px){#sortie ul{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 20px}}
+</style>
+<section id="sortie"><p id="lab">Prochaine sortie</p><h2 class="xl date" id="date">Dimanche</h2><p id="heure"></p>
+<ul><li><b class="xl">Dim. 10 h</b>5 km tranquilles, puis un café</li><li><b class="xl">Mer. 19 h</b>La sortie après le travail</li><li><b class="xl">0 €</b>Pas d’adhésion, pas d’engagement</li><li><b class="xl">Le lieu</b>Envoyé aux inscrites avant chaque sortie</li></ul></section>
+<style>
+#commu{background:var(--nuit);color:var(--rose);padding:clamp(56px,8vw,120px) var(--g)}#commu h2{color:#fff}#commu .in{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:clamp(28px,4vw,56px)}
+#commu .in div{border:2px solid #5A1424;border-radius:32px;padding:clamp(22px,2.6vw,34px)}#commu b{display:block;font-size:clamp(28px,3.4vw,48px);color:#FFB547;margin-bottom:12px}#commu .in div:nth-child(2) b{color:var(--corail)}#commu .in div:nth-child(3) b{color:var(--rose)}
+@media(max-width:900px){#commu .in{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="commu"><h2 class="xl">Plus qu’une sortie, une bande</h2><div class="in">
+<div><b class="xl">Le groupe</b>Entre deux sorties, on se motive, on partage nos runs et on trouve une copine pour courir en semaine.</div>
+<div><b class="xl">Les binômes</b>Tu débarques dans le coin ou tu n’oses pas venir seule ? On te présente une fille du club avant ta première sortie.</div>
+<div><b class="xl">Les courses</b>Quand certaines s’inscrivent à une course du coin, les autres viennent courir avec elles ou les encourager.</div></div></section>
+<style>
+#deroule{padding:clamp(56px,8vw,120px) 0;background:#fff;color:var(--grenat)}#deroule ol{list-style:none;padding:0}
+#deroule li{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:8px 40px;align-items:center;padding:clamp(20px,2.6vw,36px) var(--g);transition:background .25s,color .25s}
+#deroule li+li{border-top:2px solid var(--rose)}#deroule h3{font-size:clamp(38px,8vw,124px)}#deroule li p{color:var(--nuit);font-size:19px;max-width:28em}
+@media(hover:hover){#deroule li:hover{background:var(--corail);color:#fff}#deroule li:hover p{color:#fff;font-weight:700}}
+@media(max-width:700px){#deroule li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="deroule" aria-label="Le déroulé d’un dimanche"><ol>
+<li><h3 class="xl">On arrive</h3><p>On fait connaissance, on s’échauffe. Venir seule, c’est très bien.</p></li>
+<li><h3 class="xl">On court</h3><p>Une fille ouvre, une autre ferme la marche. On suit l’allure de la dernière.</p></li>
+<li><h3 class="xl">On papote</h3><p>Si tu ne peux plus parler, on ralentit. Marcher un peu, ça compte aussi.</p></li>
+<li><h3 class="xl">On reste</h3><p>Retour au point de départ toutes ensemble, puis café pour celles qui veulent.</p></li></ol></section>
+<style>
+#questions{padding:clamp(56px,8vw,120px) var(--g)}#questions h2{color:var(--grenat)}#questions dl{margin-top:clamp(28px,4vw,56px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+#questions dl div{background:#fff;border-radius:32px;padding:clamp(24px,3vw,40px)}#questions dl div:nth-child(1){background:var(--grenat);color:var(--rose)}#questions dl div:nth-child(4){background:#FFB547}
+#questions dt{font-size:clamp(24px,2.7vw,38px);line-height:1.02;font-weight:900;font-stretch:125%;letter-spacing:-.035em;margin-bottom:14px}
+@media(max-width:700px){#questions dl{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="questions"><h2 class="xl">Tous niveaux, vraiment</h2><dl>
+<div><dt>Jamais couru ?</dt><dd>Parfait. On alterne course et marche, et personne n’est laissée derrière.</dd></div>
+<div><dt>Tu cours déjà ?</dt><dd>C’est ta sortie facile de la semaine, avec du monde autour.</dd></div>
+<div><dt>Tu apportes quoi ?</dt><dd>Des baskets de running, de l’eau, ton téléphone et une couche en plus.</dd></div>
+<div><dt>Tramontane ?</dt><dd>S’il y a trop de vent ou de pluie, on prévient dans le groupe avant le départ.</dd></div></dl></section>
+<style>
+#rejoindre{background:var(--corail);color:#fff;padding:clamp(56px,8vw,120px) var(--g) 28px}#rejoindre h2{font-size:clamp(60px,16vw,260px)}
+.cta{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:28px 56px;align-items:end;margin:clamp(28px,4vw,56px) 0 clamp(56px,8vw,110px)}.cta>p{font-size:22px;font-weight:800;line-height:1.35}
+.bul{background:#fff;color:var(--nuit);border-radius:32px 32px 6px 32px;padding:clamp(22px,2.6vw,34px)}#msg{font-size:20px;margin-bottom:22px}footer{font-weight:800}
+@media(max-width:700px){.cta{grid-template-columns:minmax(0,1fr)}.bul .btn{width:100%}}
+</style>
+<section id="rejoindre"><h2 class="xl">Tu viens ?</h2><div class="cta"><p>Envoie ce message à Elles du Sud sur Instagram. Le compte ouvre bientôt.</p>
+<div class="bul"><p id="msg">Salut ! Je veux courir avec Elles du Sud. Je m’appelle …, je cours : jamais / parfois / souvent, et je préfère : dimanche / mercredi / les deux. Tu m’ajoutes au groupe ?</p><button class="btn" id="cop" type="button">Copier le message</button></div></div>
+<footer>Elles du Sud, Pyrénées-Orientales</footer></section>
+</main>
+<script>{
+const $=i=>document.getElementById(i),n=new Date(),f=new Date(2027,0,10,11);
+const nx=(wd,hr)=>{const d=new Date(n.getFullYear(),n.getMonth(),n.getDate()+(wd-n.getDay()+7)%7,hr+1);if(d<n)d.setDate(d.getDate()+7);return d};
+let d=[nx(0,10),nx(3,19)].sort((a,b)=>a-b)[0];
+if(d<f){d=f;$('lab').textContent='Première sortie'}
+const t=d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});$('date').textContent=t[0].toUpperCase()+t.slice(1);
+$('heure').textContent=d.getDay()?'19 h, sortie après le travail':'10 h, 5 km puis un café';
+const b=$('cop');b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($('msg').textContent);b.textContent='Message copié'}catch(e){getSelection().selectAllChildren($('msg'));b.textContent='Sélectionné : copie-le'}setTimeout(()=>b.textContent='Copier le message',2500)});
+}</script>
+</body></html>
